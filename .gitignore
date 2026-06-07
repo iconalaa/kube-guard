@@ -1,3 +1,7 @@
+# ── Root artifacts (stale from initial scaffold) ─────────────
+node_modules/
+.next/
+
 # ── Frontend ─────────────────────────────────────────────────
 frontend/node_modules/
 frontend/.next/
@@ -54,3 +58,4 @@ desktop.ini
 
 # ── Claude Code ──────────────────────────────────────────────
 .claude/settings.local.json
+.claude/scheduled_tasks.lock
